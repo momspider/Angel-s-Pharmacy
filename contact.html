@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Angel's Pharmacy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-container">
+    <a class="brand" href="index.html">
+      <div class="brand-icon">A+</div>
+      Angel's Pharmacy
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+    <ul id="nav-menu" class="nav-menu" hidden>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="more-info.html">More Info</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="page-banner">
+    <h1>Contact Us</h1>
+    <p>Have questions about prescriptions, orders, or medicines? We're here to help.</p>
+  </div>
+
+  <!-- Contact info + form side by side on larger screens -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;">
+
+    <div style="display:flex;flex-direction:column;gap:16px;">
+
+      <div class="card">
+        <h2>Branch Locations</h2>
+        <div class="info-row">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-label">Punturin Branch</div>
+            <div class="info-value">[Address], Punturin, Valenzuela City</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-label">Malinta Branch</div>
+            <div class="info-value">[Address], Malinta, Valenzuela City</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Get in Touch</h2>
+        <div class="info-row">
+          <div class="info-icon">📧</div>
+          <div>
+            <div class="info-label">Email</div>
+            <div class="info-value"><a href="mailto:hello@angelspharmacy.ph" style="color:var(--red);">hello@angelspharmacy.ph</a></div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">📞</div>
+          <div>
+            <div class="info-label">Phone / Mobile</div>
+            <div class="info-value">[Phone number placeholder]</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">💬</div>
+          <div>
+            <div class="info-label">Facebook</div>
+            <div class="info-value">[Facebook page placeholder]</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Operating Hours</h2>
+        <div class="info-row">
+          <div class="info-icon">🗓️</div>
+          <div>
+            <div class="info-label">Monday – Friday</div>
+            <div class="info-value">8:00 AM – 6:00 PM</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">🗓️</div>
+          <div>
+            <div class="info-label">Saturday</div>
+            <div class="info-value">8:00 AM – 12:00 PM</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">🚫</div>
+          <div>
+            <div class="info-label">Sunday</div>
+            <div class="info-value">Closed</div>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="small">We typically respond to inquiries within <strong style="color:var(--red);">24 hours</strong> on business days.</div>
+      </div>
+
+    </div>
+
+
+    <div class="card" style="align-self:start;">
+      <h2>Send a Message</h2>
+      <p class="muted" style="margin-bottom:18px;">Fill out the form and we'll get back to you as soon as possible.</p>
+
+      <div id="contact-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="yourname@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number (optional)</label>
+          <input id="phone" name="phone" type="tel" placeholder="09XX XXX XXXX" />
+        </div>
+        <div class="form-group">
+          <label for="branch">Branch Concern</label>
+          <select id="branch" name="branch" style="width:100%;padding:10px 14px;border-radius:10px;border:1.5px solid var(--border);font-family:inherit;font-size:14px;background:var(--off-white);color:var(--text);">
+            <option value="">Select a branch</option>
+            <option value="punturin">Punturin Branch</option>
+            <option value="malinta">Malinta Branch</option>
+            <option value="general">General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" placeholder="Describe your question or concern…" required></textarea>
+        </div>
+        <button class="btn" type="button" id="send-message" style="width:100%;padding:11px;">Send Message</button>
+        <div style="margin-top:8px;font-size:11px;color:var(--muted);text-align:center;">
+          ⚙️ Live form submission coming soon — this will open your mail app as a fallback.
+        </div>
+        <div id="form-feedback" style="margin-top:12px;font-size:13px;font-weight:600;color:var(--red);display:none;"></div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<footer style="max-width:1140px;margin:0 auto;padding:20px;text-align:center;color:var(--muted);font-size:12px;border-top:1px solid var(--border);">
+  <span id="year"></span> Angel's Pharmacy — Valenzuela City
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="backend.js" defer></script>
+<script>
+  document.getElementById('send-message').addEventListener('click', function() {
+    const name   = document.getElementById('name').value.trim();
+    const email  = document.getElementById('email').value.trim();
+    const msg    = document.getElementById('msg').value.trim();
+    const branch = document.getElementById('branch').value;
+    const phone  = document.getElementById('phone').value.trim();
+    const fb = document.getElementById('form-feedback');
+
+    if (!name || !email || !msg) {
+      fb.style.display = 'block';
+      fb.style.color = 'var(--red)';
+      fb.textContent = 'Please fill in all required fields.';
+      return;
+    }
+
+    // Build a mailto: fallback so the form is functional even without a backend.
+    // Replace this with a real API call (e.g. Formspree, EmailJS, or your own endpoint) in production.
+    const branchLabel = branch ? `Branch: ${branch}\n` : '';
+    const phoneLabel  = phone  ? `Phone: ${phone}\n`   : '';
+    const body = encodeURIComponent(
+      `Name: ${name}\n${phoneLabel}${branchLabel}\n${msg}`
+    );
+    const subject = encodeURIComponent(`Inquiry from ${name} — Angel's Pharmacy`);
+    window.location.href = `mailto:hello@angelspharmacy.ph?subject=${subject}&body=${body}`;
+
+    fb.style.display = 'block';
+    fb.style.color = '#2e7d32';
+    fb.textContent = '✓ Opening your mail app… If nothing happens, email us directly at hello@angelspharmacy.ph';
+
+    document.getElementById('name').value  = '';
+    document.getElementById('email').value = '';
+    document.getElementById('phone').value = '';
+    document.getElementById('msg').value   = '';
+    document.getElementById('branch').value = '';
+  });
+</script>
+</body>
+</html>
